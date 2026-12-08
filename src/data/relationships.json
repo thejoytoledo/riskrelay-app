@@ -1,0 +1,229 @@
+[
+  {
+    "id": "r1",
+    "source": "Snowflake",
+    "target": "Amazon Web Services",
+    "type": "Hosting",
+    "dataShared": [
+      "Customer metadata",
+      "Company data"
+    ],
+    "permission": "Runs on AWS infrastructure",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r2",
+    "source": "Lumenrift Analytics",
+    "target": "Amazon Web Services",
+    "type": "Hosting",
+    "dataShared": [
+      "Customer metadata"
+    ],
+    "permission": "Runs on AWS infrastructure",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r3",
+    "source": "Rippling",
+    "target": "Amazon Web Services",
+    "type": "Hosting",
+    "dataShared": [
+      "Company employee data",
+      "Company sensitive employee data"
+    ],
+    "permission": "Runs on AWS infrastructure",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r4",
+    "source": "Kestrel Ledger Technologies",
+    "target": "Google Cloud Platform",
+    "type": "Hosting",
+    "dataShared": [
+      "Cardholder data",
+      "Company sensitive data"
+    ],
+    "permission": "Runs on GCP infrastructure",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r5",
+    "source": "Lumenrift Analytics",
+    "target": "Snowflake",
+    "type": "Data transfer",
+    "dataShared": [
+      "Customer metadata",
+      "pseudonymized product usage events"
+    ],
+    "permission": "Scheduled export into warehouse (write)",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r6",
+    "source": "Salesforce",
+    "target": "Lumenrift Analytics",
+    "type": "API",
+    "dataShared": [
+      "Customer metadata",
+      "marketing contact data"
+    ],
+    "permission": "Read-only API",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r7",
+    "source": "Rippling",
+    "target": "Kestrel Ledger Technologies",
+    "type": "Data transfer",
+    "dataShared": [
+      "Payroll bank details",
+      "Company sensitive employee data"
+    ],
+    "permission": "Payroll funding file (write)",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r8",
+    "source": "DocuSign",
+    "target": "Salesforce",
+    "type": "API",
+    "dataShared": [
+      "Company data (contracts)"
+    ],
+    "permission": "Read/write API",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r9",
+    "source": "Jira",
+    "target": "Slack",
+    "type": "OAuth",
+    "dataShared": [
+      "Customer metadata",
+      "Company data"
+    ],
+    "permission": "Post notifications",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r10",
+    "source": "Salesforce",
+    "target": "Slack",
+    "type": "OAuth",
+    "dataShared": [
+      "Customer metadata"
+    ],
+    "permission": "Post notifications",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r11",
+    "source": "Salesforce",
+    "target": "Entra (Office 365)",
+    "type": "SSO",
+    "dataShared": [
+      "Identity"
+    ],
+    "permission": "SAML SSO",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r12",
+    "source": "Slack",
+    "target": "Entra (Office 365)",
+    "type": "SSO",
+    "dataShared": [
+      "Identity"
+    ],
+    "permission": "SAML SSO",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r13",
+    "source": "Jira",
+    "target": "Entra (Office 365)",
+    "type": "SSO",
+    "dataShared": [
+      "Identity"
+    ],
+    "permission": "SAML SSO",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r14",
+    "source": "Rippling",
+    "target": "Entra (Office 365)",
+    "type": "SSO",
+    "dataShared": [
+      "Identity"
+    ],
+    "permission": "SAML SSO",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r15",
+    "source": "Kestrel Ledger Technologies",
+    "target": "Entra (Office 365)",
+    "type": "SSO",
+    "dataShared": [
+      "Identity"
+    ],
+    "permission": "SAML SSO",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r16",
+    "source": "DocuSign",
+    "target": "Entra (Office 365)",
+    "type": "SSO",
+    "dataShared": [
+      "Identity"
+    ],
+    "permission": "SAML SSO",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r17",
+    "source": "Vanta",
+    "target": "Amazon Web Services",
+    "type": "API",
+    "dataShared": [
+      "Configuration metadata"
+    ],
+    "permission": "Read-only",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r18",
+    "source": "Vanta",
+    "target": "Google Cloud Platform",
+    "type": "API",
+    "dataShared": [
+      "Configuration metadata"
+    ],
+    "permission": "Read-only",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r19",
+    "source": "Vanta",
+    "target": "Microsoft Azure",
+    "type": "API",
+    "dataShared": [
+      "Configuration metadata"
+    ],
+    "permission": "Read-only",
+    "basis": "Assumed (demo)"
+  },
+  {
+    "id": "r20",
+    "source": "Vanta",
+    "target": "Entra (Office 365)",
+    "type": "API",
+    "dataShared": [
+      "Identity and configuration metadata"
+    ],
+    "permission": "Read-only",
+    "basis": "Assumed (demo)"
+  }
+]

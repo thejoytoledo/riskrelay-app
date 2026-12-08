@@ -1,0 +1,24 @@
+# Roadmap
+- [x] Fill fourth parties from web_subprocessors.csv (keep Vanta data; Azure/Kestrel/Lumenrift = no data; Entra/Slack partial)
+- [x] AI risk summary per vendor on detail view, with "last generated" time
+- [x] Make the connection maps easy for anyone to understand (plain labels, legend, explanation)
+- [x] Pop-up per vendor with a plain exposure summary
+- [x] Revamp connection map into boxes and lines
+- [x] Per-vendor risk summary + action items to lower/mitigate risk (in pop-up)
+- [x] From RiskRelay: live CISA known-exploited-vulnerability check per vendor
+- [x] From RiskRelay: 5-stage lifecycle checklist (Complete/Attention/Gap) in vendor pop-up
+- [x] From RiskRelay: vendor table search + filters (high risk, has gaps)
+- [x] From RiskRelay: approval decision (Approved / Conditional with reason)
+- [x] Stale evidence list page; click through to vendor page to update details and evidence
+- [x] Combine: RiskRelay typed relationships + connected risk (blast radius) ; map-first friendly layout
+- [x] Restyle UI to match RiskRelay look
+- [x] Vendors page and Urgent reviews page
+- [x] Reports page: summary built from current data
+- [x] Plain-language pass for non-GRC users (jargon, explanations, start-here guide)
+- [x] Light / dark / automatic color setting
+- [x] Decision: green Approve, orange Approve with conditions, friendlier
+- [x] Profile: signed-in user's name, email, role
+- [x] Live demo: vendor change (new subprocessor) triggers review on map
+- [x] Label links as public source vs assumed
+- [x] Clearer legend on supply chain map
+- [x] Map: critical vendors first, descending risk

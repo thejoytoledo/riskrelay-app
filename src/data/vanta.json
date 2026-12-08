@@ -1,0 +1,449 @@
+{
+ "syncedAt": "2026-11-12T22:13:00Z",
+ "vendors": {
+  "Vanta": {
+   "vantaId": "6aecd04dc932b17fe040febb",
+   "state": "ACTIVE",
+   "contactName": "Vanta team",
+   "contactEmail": "support@vanta.com",
+   "trustCenterUrls": [
+    "https://trust.vanta.com"
+   ],
+   "riskAttributes": [
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's metadata",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Your company's sensitive data",
+     "riskLevel": "HIGH"
+    },
+    {
+     "label": "Minor effects",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Read production systems",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "Amazon Web Services": {
+   "vantaId": "6aecd0a1c932b17fe0411e68",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [],
+   "riskAttributes": [
+    {
+     "label": "Customer data",
+     "riskLevel": "HIGH"
+    },
+    {
+     "label": "Customer metadata",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's metadata",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Your company's sensitive data",
+     "riskLevel": "HIGH"
+    },
+    {
+     "label": "Critical effects",
+     "riskLevel": "CRITICAL"
+    },
+    {
+     "label": "Write or modify production systems",
+     "riskLevel": "CRITICAL"
+    },
+    {
+     "label": "Communicate to employees",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Communicate to customers",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "Microsoft Azure": {
+   "vantaId": "6aecd0a3c932b17fe0411f19",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [],
+   "riskAttributes": [
+    {
+     "label": "Customer data",
+     "riskLevel": "HIGH"
+    },
+    {
+     "label": "Customer metadata",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's metadata",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Your company's sensitive data",
+     "riskLevel": "HIGH"
+    },
+    {
+     "label": "Critical effects",
+     "riskLevel": "CRITICAL"
+    },
+    {
+     "label": "Write or modify production systems",
+     "riskLevel": "CRITICAL"
+    },
+    {
+     "label": "Communicate to employees",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Communicate to customers",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "Google Cloud Platform": {
+   "vantaId": "6aecd0a4c932b17fe0411fba",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [],
+   "riskAttributes": [
+    {
+     "label": "Customer data",
+     "riskLevel": "HIGH"
+    },
+    {
+     "label": "Customer metadata",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's metadata",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Your company's sensitive data",
+     "riskLevel": "HIGH"
+    },
+    {
+     "label": "Critical effects",
+     "riskLevel": "CRITICAL"
+    },
+    {
+     "label": "Write or modify production systems",
+     "riskLevel": "CRITICAL"
+    },
+    {
+     "label": "Communicate to employees",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Communicate to customers",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "Entra (Office 365)": {
+   "vantaId": "6aecd0a5c932b17fe0412053",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [],
+   "riskAttributes": [
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's metadata",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Minor effects",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Write or modify internal systems",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "Jira": {
+   "vantaId": "6aecd0a6c932b17fe0412066",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [
+    "https://app.conveyor.com/profile/atlassian"
+   ],
+   "riskAttributes": [
+    {
+     "label": "Customer metadata",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Minor effects",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Write or modify internal systems",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Communicate to employees",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "Salesforce": {
+   "vantaId": "6aecd0a6c932b17fe041207c",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [
+    "https://trust.salesforce.com"
+   ],
+   "riskAttributes": [
+    {
+     "label": "Customer metadata",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's metadata",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Minor effects",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Write or modify internal systems",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Communicate to employees",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Communicate to customers",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "DocuSign": {
+   "vantaId": "6aecd0a7c932b17fe0412093",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [
+    "https://app.conveyor.com/profile/docusign",
+    "https://trust.lexion.ai"
+   ],
+   "riskAttributes": [
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's metadata",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Minor effects",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Write or modify internal systems",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "Snowflake": {
+   "vantaId": "6aecd6a3b9d2b3dda4b17667",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [
+    "https://trust.snowflake.com"
+   ],
+   "riskAttributes": [
+    {
+     "label": "Customer metadata",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's metadata",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Minor effects",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Read production systems",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "Slack": {
+   "vantaId": "6aecd6a3b9d2b3dda4b17668",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [
+    "https://slack.com/trust"
+   ],
+   "riskAttributes": [
+    {
+     "label": "Customer metadata",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Minor effects",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Write or modify internal systems",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Communicate to employees",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "Lumenrift Analytics": {
+   "vantaId": "6aecd6a3b9d2b3dda4b17669",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [],
+   "riskAttributes": [
+    {
+     "label": "Customer metadata",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's metadata",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Minor effects",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Read production systems",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "Rippling": {
+   "vantaId": "6aecd6a3b9d2b3dda4b1766a",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [
+    "https://trust.rippling.com"
+   ],
+   "riskAttributes": [
+    {
+     "label": "Your company's metadata",
+     "riskLevel": "LOW"
+    },
+    {
+     "label": "Your company's sensitive employee data",
+     "riskLevel": "HIGH"
+    },
+    {
+     "label": "Your company's employee data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Major effects",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Write or modify internal systems",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Communicate to employees",
+     "riskLevel": "MEDIUM"
+    }
+   ]
+  },
+  "Kestrel Ledger Technologies": {
+   "vantaId": "6aecd6a3b9d2b3dda4b17677",
+   "state": "ACTIVE",
+   "contactName": null,
+   "contactEmail": null,
+   "trustCenterUrls": [],
+   "riskAttributes": [
+    {
+     "label": "Your company's data",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Your company's sensitive data",
+     "riskLevel": "HIGH"
+    },
+    {
+     "label": "Cardholder data",
+     "riskLevel": "HIGH"
+    },
+    {
+     "label": "Major effects",
+     "riskLevel": "MEDIUM"
+    },
+    {
+     "label": "Write or modify production systems",
+     "riskLevel": "CRITICAL"
+    }
+   ]
+  }
+ }
+}

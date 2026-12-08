@@ -1,0 +1,1172 @@
+[
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Amazon Web Services"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Mongo DB Inc."
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Chameleon Intelligent Tech, Inc."
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Cloudflare"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Confluent"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Datadog"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Courier"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "svix"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Snowflake Inc."
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Sigma"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Coefficient.io"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Dagster Labs"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Fivetran"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Qlik"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Polytomic"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Secoda.co"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Tableau"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Heap Inc."
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "OpenAI, LLC"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Anthropic"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Google"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Cohere"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Langchain (using Langsmith product)"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Microsoft"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "e2b"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "kernel.sh"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Hatchet.run"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "reducto.ai"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Lakera"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Intercom"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Salesforce"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Zapier"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Finch"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Merge.dev"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "OneSchema"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "WorkOS"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Vanta Technology Australia Pty Limited"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Vanta Technology Canada Limited"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Vanta Technology Ireland I Limited"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Vanta Technology UK Limited"
+},
+{
+"vendor": "Vanta",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Riskey Technologies Ltd."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "A100 ROW GmbH"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "A100 ROW Servicos De Dados Brasil Ltda."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "A100 ROW, Inc."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "A2P messaging Cequens FZE"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "ADS Turkey Veritaban\u0131 Hizmetleri Limited \u015eirketi"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Asia-Pacific Resources Private Limited"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Corporate Services Korea LLC"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Corporate Services Pty, Ltd"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services (Thailand) Limited"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Argentina S.R.L."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Austria GmbH"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Bahrain W.L.L."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Belgium SRL"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Bulgaria LLC"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Canada, Inc."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Colombia S.A.S."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Czech Republic s.r.o."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Denmark ApS"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Egypt LLC"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Emirates LLC"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Estonia O\u00dc"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Finland Oy"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services France SAS"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Greece Single-Member AE"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Hong Kong Limited"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Hungary Korl\u00e1tolt Felel\u0151ss\u00e9g\u0171 T\u00e1rsas\u00e1g"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services India Private Limited"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Ireland Limited"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Israel Ltd"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Italy S.R.L"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Japan G.K."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Kenya Limited"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services MX, S. de R.L. de C.V."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Malaysia Sdn. Bhd."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Muscat LLC"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Netherlands N.V."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services New Zealand Limited"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Nigeria Limited"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Norway AS"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Panama, S. de R.L."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Philippines, Inc."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Portugal, Lda"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Romania S.R.L."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services South Africa (Pty) Ltd"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Spain, S.L.U."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Sweden AB"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Switzerland GmbH"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Taiwan Limited"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services UK Limited"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Vietnam Company Limited"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services Zagreb d.o.o."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Data Services, Inc."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Technological Services SAS"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Amazon Web Services Poland sp. z o.o."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Email Data Source, Inc."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Environmental Systems Research Institute, Inc."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Grabtaxi Holdings Pte Ltd"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "HERE North America, LLC"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Infobip Ltd."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Meta Platforms Ireland Ltd."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Meta Platforms, Inc."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Nexmo Inc."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "PT Amazon Data Services Indonesia"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Route Mobile (UK) Ltd"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Servicios Amazon Data Services Chile SpA."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Servicios Amazon Data Services Peru SRL"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Sinch Americas Inc."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Tanla Digital Labs FZ-LLC"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "TeleSign Corporation"
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Twilio, Inc."
+},
+{
+"vendor": "Amazon Web Services",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Twitch Interactive, Inc."
+},
+{
+"vendor": "Microsoft Azure",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": ""
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "ARTERIA S.A."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Accenture Co. Ltd."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Accenture Inc."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Accenture Japan Ltd."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Accenture LLP"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Accenture Limited"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Accenture SAS"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Accenture SL"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Accenture Solutions Private Limited"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Artefact S.A."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Atento Argentina S.A."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Charter Investments Limited"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Cognizant Servi\u00e7os de Tecnologia e Software do Brasil S/A"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Cognizant Technology Solutions India Private Limited"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Cognizant Technology Solutions Philippines, Inc."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Cognizant Technology Solutions de Argentina SRL"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Cognizant Technology Solutions de Mexico S.A. de C.V."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Cognizant Worldwide Limited"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Competence Call Center \u0130stanbul \u00c7a\u011fr\u0131 Merkezi Hizmetleri Anonim \u015eirketi"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Concentrix Daksh Services India Private Limited"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Concentrix Solutions Corporation"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "GGLE Portugal Lda"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "GOC Philippines, Inc."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "GOC Services India Private Limited"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Argentina S.R.L."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Asia Pacific Pte. Ltd."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Australia Pty Ltd."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Austria GmbH"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Belgium NV"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Belgium NV Crystal Computing SPRL"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Brasil Internet Ltda."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Bucharest S.R.L."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Canada Corporation"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Chile Limitada"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Colombia Limitada"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Commerce Ltd."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Czech Republic, s.r.o."
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Google Denmark ApS"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Wipro LLC"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Wipro Limited"
+},
+{
+"vendor": "Google Cloud Platform",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": "Zevas Communications Ltd."
+},
+{
+"vendor": "Entra (Office 365)",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": ""
+},
+{
+"vendor": "Jira",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": ""
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Akamai Technologies, Inc."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Amazon Web Services, Inc. (AWS Polly)"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Amazon Web Services, Inc. (AWS Transcribe)"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Cloudflare"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Deepgram, Inc."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Eleven Labs Inc."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Microsoft Corporation (Microsoft Azure)"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "OpenAI, L.L.C."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Projector.is, Inc."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "SFDC Australia Pty. Ltd."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "SFDC Austria GmbH"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "SFDC Ireland Limited"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "SFDC Netherlands B.V."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "SFDC Sweden AB"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Salesforce Argentine S.R.I."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Salesforce Japan Co., Ltd."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Salesforce Systems Spain S.I."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Salesforce Tecnologia, Ltda."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Salesforce UK Limited"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Salesforce, Inc."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Salesforce.com (Thailand) Co., Ltd."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Salesforce.com Italy S.r.l"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Salesforce.com Korea Limited"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Salesforce.org"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "Salesforce.org EMEA Limited"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "WithSecure Inc."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "salesforce.com Canada Corporation"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "salesforce.com France, S.A.S."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "salesforce.com Germany GmbH"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "salesforce.com India Private Limited"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "salesforce.com Israel Ltd."
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "salesforce.com Sarl"
+},
+{
+"vendor": "Salesforce",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": "salesforce.com Singapore Pte. Ltd."
+},
+{
+"vendor": "DocuSign",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": ""
+},
+{
+"vendor": "Snowflake",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": "Snowflake Sub-Processors & Affiliates"
+},
+{
+"vendor": "Slack",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": ""
+},
+{
+"vendor": "Lumenrift Analytics",
+"vendor_state": "ACTIVE",
+"inherent_risk": "MEDIUM",
+"subprocessor": ""
+},
+{
+"vendor": "Rippling",
+"vendor_state": "ACTIVE",
+"inherent_risk": "HIGH",
+"subprocessor": ""
+},
+{
+"vendor": "Kestrel Ledger Technologies",
+"vendor_state": "ACTIVE",
+"inherent_risk": "CRITICAL",
+"subprocessor": ""
+}
+]

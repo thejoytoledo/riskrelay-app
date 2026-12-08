@@ -1,0 +1,374 @@
+[
+{
+"vendor": "Jira",
+"subprocessor": "Amazon Web Services, Inc.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Clumio, Inc.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Databricks, Inc.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Google LLC",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Microsoft Corporation",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "MongoDB, Inc.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "NetApp, Inc.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Salesforce, Inc. (Heroku)",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Snowflake, Inc.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Cantab Research Ltd (Speechmatics)",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "WorkOS, Inc.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Mailgun Technologies, Inc.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Mailchimp",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "MessageBird USA, Inc. (Bird)",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Vonage APIs (Nexmo)",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "OneSignal",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Plivo, Inc.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Twilio Inc.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "Cloudflare, Ltd.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "Jira",
+"subprocessor": "OpenAI, L.L.C.",
+"source_url": "https://www.atlassian.com/legal/sub-processors",
+"confidence_or_note": "official list"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Amazon Web Services (AWS)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Amazon Simple Email Services (Amazon SES)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Microsoft Corporation (Azure)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Microsoft Corporation (Azure AI Services)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Azure OpenAI Service",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Google, LLC (Google Cloud Platform, Vertex AI)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Google Gemini",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Equinix",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Centersquare (f/k/a Cyxtera Technologies)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "365 Data Centers (f/k/a SunGard Availability Services)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Cognizant",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Genesys Cloud",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Onfido, Inc. (acquired by Entrust)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "LIQUID, Inc.",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "GBG (IDology, Acuant)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "LexisNexis Risk Solutions FL Inc.",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Australia Post",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "FedEx Corporation",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "FaxLogic",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Cloverleaf (Infor)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "DocuSmart Inc. (Lexion)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Left Hook Inc.",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Morae Global Corporation",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "4C Consulting (Wipro Limited)",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "DocuSign",
+"subprocessor": "Liveoak Technologies, Inc.",
+"source_url": "https://assets.ctfassets.net/3fcisxc3a6xz/5i6NsTZY0dqUS5fyZGxUqi/da6dd8682c12278caebfa2b2f9b7bac2/Docusign_Services_Subprocessor_List.pdf",
+"confidence_or_note": "official list (Aug 2026 PDF; partial, service-specific sections)"
+},
+{
+"vendor": "Entra (Office 365)",
+"subprocessor": "OpenAI OpCo, LLC",
+"source_url": "https://thirdpartyindex.com/evidence/3196?view=raw",
+"confidence_or_note": "Microsoft Online Services subprocessor list snapshot (partial)"
+},
+{
+"vendor": "Entra (Office 365)",
+"subprocessor": "Snowflake, Inc.",
+"source_url": "https://thirdpartyindex.com/evidence/3196?view=raw",
+"confidence_or_note": "Microsoft Online Services subprocessor list snapshot (partial)"
+},
+{
+"vendor": "Slack",
+"subprocessor": "Amazon Web Services, Inc.",
+"source_url": "https://thirdpartyindex.com/vendors/slack",
+"confidence_or_note": "aggregator (Third Party Index; lists 9, only 3 named here)"
+},
+{
+"vendor": "Slack",
+"subprocessor": "Google Cloud",
+"source_url": "https://thirdpartyindex.com/vendors/slack",
+"confidence_or_note": "aggregator (Third Party Index; lists 9, only 3 named here)"
+},
+{
+"vendor": "Slack",
+"subprocessor": "OpenAI",
+"source_url": "https://thirdpartyindex.com/vendors/slack",
+"confidence_or_note": "aggregator (Third Party Index; lists 9, only 3 named here)"
+},
+{
+"vendor": "Rippling",
+"subprocessor": "Amazon Web Services, Inc.",
+"source_url": "https://subprocessor.info/company/rippling",
+"confidence_or_note": "aggregator (subprocessor.info; lists 12, partial)"
+},
+{
+"vendor": "Rippling",
+"subprocessor": "Google LLC (Google Cloud)",
+"source_url": "https://subprocessor.info/company/rippling",
+"confidence_or_note": "aggregator (subprocessor.info; lists 12, partial)"
+},
+{
+"vendor": "Rippling",
+"subprocessor": "Microsoft Corporation (Azure)",
+"source_url": "https://subprocessor.info/company/rippling",
+"confidence_or_note": "aggregator (subprocessor.info; lists 12, partial)"
+},
+{
+"vendor": "Rippling",
+"subprocessor": "Cloudflare, Inc.",
+"source_url": "https://subprocessor.info/company/rippling",
+"confidence_or_note": "aggregator (subprocessor.info; lists 12, partial)"
+},
+{
+"vendor": "Rippling",
+"subprocessor": "Datadog, Inc.",
+"source_url": "https://subprocessor.info/company/rippling",
+"confidence_or_note": "aggregator (subprocessor.info; lists 12, partial)"
+},
+{
+"vendor": "Rippling",
+"subprocessor": "Functional Software, Inc. (Sentry)",
+"source_url": "https://subprocessor.info/company/rippling",
+"confidence_or_note": "aggregator (subprocessor.info; lists 12, partial)"
+},
+{
+"vendor": "Rippling",
+"subprocessor": "Snowflake Inc.",
+"source_url": "https://subprocessor.info/company/rippling",
+"confidence_or_note": "aggregator (subprocessor.info; lists 12, partial)"
+},
+{
+"vendor": "Rippling",
+"subprocessor": "Stripe, Inc.",
+"source_url": "https://subprocessor.info/company/rippling",
+"confidence_or_note": "aggregator (subprocessor.info; lists 12, partial)"
+},
+{
+"vendor": "Rippling",
+"subprocessor": "Twilio SendGrid",
+"source_url": "https://subprocessor.watch/vendors/rippling",
+"confidence_or_note": "aggregator (subprocessor.watch; conflicts with subprocessor.info on entries)"
+},
+{
+"vendor": "Microsoft Azure",
+"subprocessor": "",
+"source_url": "",
+"confidence_or_note": "no public list found; Microsoft's list is behind a login or request form"
+},
+{
+"vendor": "Kestrel Ledger Technologies",
+"subprocessor": "",
+"source_url": "",
+"confidence_or_note": "no web source found for this company; search results matched unrelated companies"
+},
+{
+"vendor": "Lumenrift Analytics",
+"subprocessor": "",
+"source_url": "",
+"confidence_or_note": "no web source found for this company; search results matched unrelated companies"
+}
+]
